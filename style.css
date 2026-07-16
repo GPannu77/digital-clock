@@ -1,0 +1,16 @@
+body{
+    background-color: #000;
+    margin: 0;
+}
+#clock-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#clock{
+    font-size: 4rem;
+    color: hsl(175, 85%, 40%);
+    font-family: 'monospace', sans-serif;
+    font-weight: bold;
+}
