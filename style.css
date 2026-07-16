@@ -1,5 +1,9 @@
 body{
     background-color: #000;
+    background-image: url('background-image.avif');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
     margin: 0;
 }
 #clock-container{
@@ -9,8 +13,21 @@ body{
     height: 100vh;
 }
 #clock{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    backdrop-filter: blur(10px);
+    background-color: hsla(0, 0%, 0%, 0.121);
+    width: 75%;
+}
+#clock h1{
+    font-family: monospace;
     font-size: 4rem;
     color: hsl(175, 85%, 40%);
-    font-family: 'monospace', sans-serif;
-    font-weight: bold;
+}
+#clock h2{
+    text-align: center;
+    font-family: monospace;
+    font-size: 2rem;
+    color: hsl(175, 85%, 40%);
 }
